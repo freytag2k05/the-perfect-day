@@ -137,4 +137,38 @@ div.bottomleft {
   background-color: var(--azure-blue);
   color: black;
   max-width: 70%;
+  font-size: 175%;
+}
+h1.title {
+  font-family: "Lobster", sans-serif;
+  font-size: 800%;
+  rotate: -3deg;
+  color: var(--chartreuse);
+  text-shadow: 3px 3px black;
+  margin: 5% auto 5% auto;
+}
+h3,
+h5 {
+  text-align: center;
+  margin-top: 2%;
+}
+div.introbutton {
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  margin-top: 5%;
+}
+h1.intro,
+.end {
+  margin-top: 3%;
+}
+img.introarrow,
+.introtodo {
+  max-width: 20rem;
+  max-height: auto;
+}
+div.intro-todo {
+  align-items: center;
+  justify-content: center;
+  display: flex;
 }
